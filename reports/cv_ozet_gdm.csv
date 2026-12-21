@@ -1,0 +1,6 @@
+Model,CV_Skor,Dengesizlik_Yontemi,En_Iyi_Parametreler
+Lojistik Regresyon,0.6522,Yok,"{'clf__C': 10, 'clf__class_weight': None}"
+Naive Bayes,0.652,Yok,{'clf__var_smoothing': 1e-09}
+Random Forest,0.6695,Yok,"{'clf__class_weight': None, 'clf__max_depth': 5, 'clf__min_samples_leaf': 1, 'clf__n_estimators': 400}"
+XGBoost,0.6584,Yok,"{'clf__learning_rate': 0.03, 'clf__max_depth': 3, 'clf__n_estimators': 50}"
+MLP,0.6641,Yok,"{'clf__alpha': 0.0001, 'clf__early_stopping': False, 'clf__hidden_layer_sizes': (32,)}"
